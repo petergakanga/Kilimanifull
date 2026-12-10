@@ -1,0 +1,152 @@
+[
+  {
+    "slug": "lost-mary",
+    "name": "Lost Mary",
+    "product_brands": [
+      "Lost Mary"
+    ],
+    "image": "images/products/lost-mary-mt35000-turbo-rechargeable-disposable-vape.webp",
+    "published": true,
+    "seo_title": "",
+    "seo_description": "",
+    "h1": "",
+    "intro": "",
+    "about": "",
+    "image_alt": ""
+  },
+  {
+    "slug": "elfbar",
+    "name": "Elfbar",
+    "product_brands": [
+      "Elfbar"
+    ],
+    "image": "images/products/elf-bar-raya-d3-25k-puffs-grape-cherry.webp",
+    "published": true,
+    "seo_title": "",
+    "seo_description": "",
+    "h1": "",
+    "intro": "",
+    "about": "",
+    "image_alt": ""
+  },
+  {
+    "slug": "solobar",
+    "name": "Solobar",
+    "product_brands": [
+      "Solobar"
+    ],
+    "image": "images/products/solobar-10000-puffs-rechargeable-disposable-vape.webp",
+    "published": true,
+    "seo_title": "",
+    "seo_description": "",
+    "h1": "",
+    "intro": "",
+    "about": "",
+    "image_alt": ""
+  },
+  {
+    "slug": "al-fakher",
+    "name": "Al Fakher",
+    "product_brands": [
+      "Al Fakher"
+    ],
+    "image": "images/products/gum-mint-al-fakher-crown-bar-mega-max-40k-puffs.webp",
+    "published": true,
+    "seo_title": "",
+    "seo_description": "",
+    "h1": "",
+    "intro": "",
+    "about": "",
+    "image_alt": ""
+  },
+  {
+    "slug": "voom",
+    "name": "Voom",
+    "product_brands": [
+      "Voom"
+    ],
+    "image": "images/products/voom-neon-ultra-cherry-pop-70-000-puffs.webp",
+    "published": true,
+    "seo_title": "",
+    "seo_description": "",
+    "h1": "",
+    "intro": "",
+    "about": "",
+    "image_alt": ""
+  },
+  {
+    "slug": "nine-star",
+    "name": "Nine Star",
+    "product_brands": [
+      "Nine Star Bar Plus"
+    ],
+    "image": "images/products/nine-star-bar-plus-peach-ice-20k-puffs.jpg",
+    "published": true,
+    "seo_title": "",
+    "seo_description": "",
+    "h1": "",
+    "intro": "",
+    "about": "",
+    "image_alt": ""
+  },
+  {
+    "slug": "vapengin",
+    "name": "Vapengin",
+    "product_brands": [
+      "Vapengin"
+    ],
+    "image": "images/products/vapengin-jupiter-plus-13000-puffs-replacement-flavor-pods.webp",
+    "published": true,
+    "seo_title": "",
+    "seo_description": "",
+    "h1": "",
+    "intro": "",
+    "about": "",
+    "image_alt": ""
+  },
+  {
+    "slug": "nasty",
+    "name": "Nasty",
+    "product_brands": [
+      "Nasty"
+    ],
+    "image": "images/products/nasty-dura-puff-d9ki-9000-puffs-passion-fruit.webp",
+    "published": true,
+    "seo_title": "",
+    "seo_description": "",
+    "h1": "",
+    "intro": "",
+    "about": "",
+    "image_alt": ""
+  },
+  {
+    "slug": "vozol",
+    "name": "Vozol",
+    "product_brands": [
+      "Vozol"
+    ],
+    "image": "images/products/vozol-disposable-vape-strawberry-kiwi.webp",
+    "published": true,
+    "seo_title": "",
+    "seo_description": "",
+    "h1": "",
+    "intro": "",
+    "about": "",
+    "image_alt": ""
+  },
+  {
+    "slug": "bolt",
+    "name": "Bolt",
+    "product_brands": [
+      "Bolt"
+    ],
+    "image": "images/products/bolt-disposable-vape-mango-ice.webp",
+    "published": true,
+    "seo_title": "",
+    "seo_description": "",
+    "h1": "",
+    "intro": "",
+    "about": "",
+    "image_alt": ""
+  }
+]

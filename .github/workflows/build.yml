@@ -1,0 +1,45 @@
+name: Build site
+
+# Rebuilds the whole site (homepage, product pages, area pages, sitemap) with the Python
+# generator whenever something in source/ changes, then commits the new site/ folder.
+# You can also run it by hand: Actions tab > Build site > Run workflow.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "source/**"
+      - ".github/workflows/build.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site-build
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build site
+        run: python3 source/generate_index.py
+
+      - name: Commit rebuilt site
+        run: |
+          if [ -n "$(git status --porcelain site source/slug_map.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add site source/slug_map.json
+            git commit -m "Rebuild site [skip ci]"
+            git push
+          else
+            echo "Site is already up to date - nothing to commit."
+          fi

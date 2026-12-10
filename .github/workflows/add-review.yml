@@ -1,0 +1,74 @@
+name: Add customer review
+
+# Adds one REAL customer review and rebuilds the site. Works from the GitHub mobile site/app:
+# Actions tab > Add customer review > Run workflow, then fill in the form.
+# Only enter reviews that customers actually gave you.
+
+on:
+  workflow_dispatch:
+    inputs:
+      product:
+        description: "Product SKU, or part of its name (e.g. solobar 50)"
+        required: true
+      author:
+        description: "Customer first name"
+        required: true
+      rating:
+        description: "Stars"
+        type: choice
+        options: ["5", "4", "3", "2", "1"]
+        default: "5"
+        required: true
+      text:
+        description: "What the customer said (their own words)"
+        required: true
+      source:
+        description: "Where the review came from"
+        type: choice
+        options: ["WhatsApp", "Google", "Instagram", "In store", "Other"]
+        default: "WhatsApp"
+        required: true
+      date:
+        description: "Date as YYYY-MM-DD (leave empty for today)"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site-build
+  cancel-in-progress: false
+
+jobs:
+  add-review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Add review
+        env:
+          PRODUCT: ${{ inputs.product }}
+          AUTHOR: ${{ inputs.author }}
+          RATING: ${{ inputs.rating }}
+          TEXT: ${{ inputs.text }}
+          SOURCE: ${{ inputs.source }}
+          DATE: ${{ inputs.date }}
+        run: |
+          args=(--product "$PRODUCT" --author "$AUTHOR" --rating "$RATING" --text "$TEXT" --source "$SOURCE")
+          if [ -n "$DATE" ]; then args+=(--date "$DATE"); fi
+          python3 source/add_review.py "${args[@]}"
+
+      - name: Build site
+        run: python3 source/generate_index.py
+
+      - name: Commit review and rebuilt site
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add source/reviews.json source/slug_map.json site
+          git commit -m "Add customer review [skip ci]"
+          git push

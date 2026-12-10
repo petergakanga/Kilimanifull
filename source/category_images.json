@@ -1,0 +1,16 @@
+{
+  "_help": "Pick the image shown for each category in the homepage left menu. Value = an image URL / site path (e.g. images/categories/lost-mary.webp), or \"auto\" to use that category's first product photo. Remove a line (or leave \"\") to keep the plain icon. Then run: python3 generate_index.py",
+  "featured": "images/products/voom-neon-ultra-blackberry-pop-70-000-puffs.webp",
+  "all": "images/products/elfbar-raya-d3-25k-puffs-disposable-vapes-all-flavours.webp",
+  "lost-mary": "images/products/lost-mary-mt35000-turbo-rechargeable-disposable-vape.webp",
+  "elfbar": "images/products/elf-bar-raya-d3-25k-puffs-grape-cherry.webp",
+  "solobar": "images/products/solobar-10000-puffs-rechargeable-disposable-vape.webp",
+  "al-fakher": "images/products/gum-mint-al-fakher-crown-bar-mega-max-40k-puffs.webp",
+  "voom": "images/products/voom-neon-ultra-cherry-pop-70-000-puffs.webp",
+  "nine-star": "images/products/nine-star-bar-plus-peach-ice-20k-puffs.jpg",
+  "vapengin": "images/products/vapengin-jupiter-plus-13000-puffs-replacement-flavor-pods.webp",
+  "nasty": "images/products/nasty-dura-puff-d9ki-9000-puffs-passion-fruit.webp",
+  "vozol": "images/products/vozol-disposable-vape-strawberry-kiwi.webp",
+  "bolt": "images/products/bolt-disposable-vape-mango-ice.webp",
+  "others": "images/products/oxbar-35k-puffs-peach-ice.webp"
+}
